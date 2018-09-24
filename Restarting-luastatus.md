@@ -12,7 +12,7 @@
   ````sh
   #!/bin/sh
   while true; do
-      luastatus -b stdout <...args...>
+      luastatus <...args...>
       if [ $? -ne 129 ]; then  # not SIGHUP
           break
       fi

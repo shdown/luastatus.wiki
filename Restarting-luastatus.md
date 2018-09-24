@@ -8,7 +8,7 @@
   `pkill -x luastatus; luastatus <...args...>`
 
 * stdout/general case:
-  Launch luastatus with
+  launch luastatus with
   ````sh
   #!/bin/sh
   while true; do

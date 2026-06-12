@@ -43,10 +43,28 @@ q=( qemu-system-x86_64 -m 3G -enable-kvm -drive file=./ubuntu.qcow2,index=0,medi
 +bindsym $mod+p exec wmenu-run
 ```
 
-14. Adjust font size in foot: run `mkdir ~/.config/foot && printf '%s\n' '[main]' 'font=monospace:size=12' > ~/.config/foot/foot.ini`
+14. Set up multiple keyboard layouts:
+```
+cat >> ~/.config/sway/config <<EOF
+
+input type:keyboard {
+    xkb_layout "us,ru"
+    xkb_options "grp:alt_space_toggle"
+}
+EOF
+```
+
+15. Adjust font size in foot: run
+```
+mkdir ~/.config/foot;
+cat > ~/.config/foot/foot.ini <<EOF
+[main]
+font=monospace:size=12
+EOF
+```
 
 ## < /if first run >
 
-15. Run sway: simply run `sway`
+16. Run sway: simply run `sway`
 
-16. Remember key bindings: Win+Enter: open terminal, Win+p: run wmenu
+17. Remember key bindings: Win+Enter: open terminal, Win+p: run wmenu

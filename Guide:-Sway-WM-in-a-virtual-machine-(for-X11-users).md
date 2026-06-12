@@ -1,3 +1,5 @@
+This is for testing the `sway-xkb` plugin.
+
 # Installing Ubuntu in a virtual machine
 
 1. Create a disk image:

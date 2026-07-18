@@ -14,7 +14,7 @@ q=( qemu-system-x86_64 -m 3G -enable-kvm -drive file=./ubuntu.qcow2,index=0,medi
 
 3. Download Ubuntu and boot from LiveCD:
 ```
-"${q[@]}" -cdrom ./ubuntu-26.04-desktop-amd64.iso -boot d -drive
+"${q[@]}" -cdrom ./ubuntu-26.04-desktop-amd64.iso -boot d
 ```
 
 4. Install Ubuntu in the VM
